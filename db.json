@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Kopi Arabika",
+      "category": "Minuman",
+      "price": 35000,
+      "stock": 24,
+      "sold": 86,
+      "trend": "up",
+      "image": "assets/images/coffee.png"
+    },
+    {
+      "id": "2",
+      "name": "Keripik Pisang",
+      "category": "Makanan",
+      "price": 18000,
+      "stock": 40,
+      "sold": 120,
+      "trend": "up",
+      "image": "assets/images/chips.png"
+    },
+    {
+      "id": "3",
+      "name": "Teh Herbal",
+      "category": "Minuman",
+      "price": 25000,
+      "stock": 15,
+      "sold": 65,
+      "trend": "down",
+      "image": "assets/images/tea.png"
+    },
+    {
+      "id": "4",
+      "name": "Madu Hutan",
+      "category": "Kesehatan",
+      "price": 55000,
+      "stock": 18,
+      "sold": 50,
+      "trend": "up",
+      "image": "assets/images/honey.png"
+    },
+    {
+      "id": "5",
+      "name": "Brownies Coklat",
+      "category": "Makanan",
+      "price": 45000,
+      "stock": 12,
+      "sold": 75,
+      "trend": "up",
+      "image": "assets/images/cake.png"
+    },
+    {
+      "id": "6",
+      "name": "Susu Kedelai",
+      "category": "Minuman",
+      "price": 15000,
+      "stock": 30,
+      "sold": 42,
+      "trend": "down",
+      "image": "assets/images/milk.png"
+    },
+    {
+      "id": "7",
+      "name": "Sambal Rumahan",
+      "category": "Makanan",
+      "price": 22000,
+      "stock": 20,
+      "sold": 91,
+      "trend": "up",
+      "image": "assets/images/sambal.png"
+    },
+    {
+      "id": "8",
+      "name": "Kacang Oven",
+      "category": "Snack",
+      "price": 28000,
+      "stock": 10,
+      "sold": 37,
+      "trend": "down",
+      "image": "assets/images/snack.png"
+    }
+  ]
+}
